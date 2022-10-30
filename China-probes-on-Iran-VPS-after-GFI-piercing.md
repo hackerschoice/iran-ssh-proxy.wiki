@@ -50,12 +50,13 @@ We looked up the Geo-Location for the source of the probes after:
 
 Some notes and gut feelings
 * The CHINA's probe's 3 way handshake completed when ours was 'held in limbo' and did not complete. My gut feeling is that we got probed by an active component of the GFI to determine the service running on our VPS.
-* It was a rather quiet time in regards to stray network traffic. It was a 'blackout' and the tcpdump did not miss-fire or showed any other traffic but OUR and the PROBE. 
+* It was a rather quiet time in regards to stray network traffic. It was a 'blackout' and the tcpdump did not miss-fire or showed any other traffic but OURS and the PROBE's. 
+* We were not able to reproduce this the day after. Perhaps we have to wait until there are severe disruptions again.
 * I'm not from Iran (I'm german). I have never been to Iran. I have never done business with Iran. I dont even know anyone from Iran or have ever spoken to anyone in Iran until a week ago. I was intellectually interested how the GFI works and I was appalled how the illegal Regime in Iran is treating the people and the Regime's blatant disregard of the [UDHR](https://www.un.org/en/about-us/universal-declaration-of-human-rights) - likely the most important treaty that Iran ever signed.
 * I now know some people in Iran. Mostly admins and IT geeks. They are smart. Their cleverness goes beyond normal. It's more than what you learn at Universities. It's true passion. There is a loose hierarchy of who is more elite. It's a tight knit community - everybody knows or has heard of each other. They all want their country back (and oust the illegal Regime). Running a GFI takes experience, skills and constant (almost real-time) maintenance and adjustments. I cant fathom that a large enough group of regime-loyal IT-Admins exists who would betray their people and their country that effectively. If I were the illegal Regime of Iran then I would not task the people who rebel against to run the GFI. How foolish would that be?
 
 
 About me:
-I've over 30 years of experience in network evasion and network protocol (starting with CCIT5). I've been part of various IETF working groups (IPSEC, TLS, DNSSec, ..) and designed various network communication and security protocol. I've broken some as well (GSM, Tetra, ..). Some people would describe me as a hacker. I enjoy curious problems.
+I've 30 years of experience in network evasion and network protocol (starting with CCIT5). I've been part of various IETF working groups (IPSEC, TLS, DNSSec, ..) and designed various network communication and security protocol. I've broken some as well (GSM, Tetra, ..). Some people would describe me as a hacker. I enjoy curious problems.
  
  
