@@ -1,5 +1,7 @@
 Information in regards to the TCP PORT PROBES from China that hit our server in Iran when testing TCP ports.
 
+The companion article: https://blog.thc.org/the-iran-firewall-a-preliminary-report
+
 Our goal was to find the most reliable method to get network traffic out of Iran during times of severe disruption. For this we needed to gain a better understanding of what ports and protocols are filtered and in which direction. 
 
 It was a day during severe disruption - the most severe we have witnessed (and not witnessed since). A golden hour for any researcher.
